@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Bannerfall Tactics — a tiny turn-based tactics game</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #10161f;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #dbe7f4;
+  }
+  body {
+    display: flex; flex-direction: column; align-items: center;
+    justify-content: center; min-height: 100vh; padding: 12px;
+    background:
+      radial-gradient(1100px 520px at 50% -8%, rgba(232, 200, 90, 0.14), transparent 60%),
+      radial-gradient(900px 600px at 85% 110%, rgba(80, 140, 220, 0.12), transparent 60%),
+      linear-gradient(180deg, #18222e 0%, #10161f 100%);
+  }
+  #game {
+    width: min(1280px, 100%);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(200, 220, 245, 0.14);
+    touch-action: manipulation;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  footer {
+    margin-top: 10px; font-size: 13px; color: rgba(185, 201, 220, 0.75);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Bannerfall Tactics game board"></canvas>
+<footer>Bannerfall Tactics — click or tap a hero, move on blue tiles, strike red foes. E ends the turn, R restarts.</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
